@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Minimalist Developer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; margin: 0; padding: 20px; max-width: 800px; margin: 0 auto; }
+        h1, h2 { color: #007bff; }
+        code { background: #f4f4f4; padding: 2px 4px; border-radius: 4px; }
+        pre { background: #f4f4f4; padding: 10px; border-radius: 4px; overflow-x: auto; }
+        ul { margin-left: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Documentation: Minimalist Developer Portfolio Template</h1>
+    <p>Selamat datang di dokumentasi untuk template "Minimalist Developer Portfolio – One Page Template". Template ini dirancang untuk mudah dikustomisasi dan responsif. Ikuti panduan di bawah ini untuk memodifikasi template sesuai kebutuhan Anda.</p>
+
+    <h2>Struktur File</h2>
+    <p>Template ini menggunakan struktur folder yang rapi untuk kemudahan pengelolaan:</p>
+    <pre>
+minimalist-developer-portfolio/
+├── index.html                 # Halaman utama template
+├── documentation.html         # File dokumentasi ini
+├── assets/
+│   ├── css/
+│   │   └── style.css          # File CSS utama dengan variabel
+│   ├── js/
+│   │   └── script.js          # JavaScript untuk dark mode dan animasi
+│   └── img/                   # Folder untuk gambar (ganti placeholder dengan gambar asli)
+│       ├── hero-bg.jpg
+│       ├── profile.jpg
+│       ├── project1.jpg
+│       ├── project2.jpg
+│       ├── project3.jpg
+│       └── favicon.ico
+    </pre>
+
+    <h2>Cara Mengubah Warna Utama (Primary Color)</h2>
+    <p>Template menggunakan CSS variables untuk kemudahan pengubahan warna. Buka file <code>assets/css/style.css</code> dan cari bagian <code>:root</code>:</p>
+    <pre>
+:root {
+    --primary-color: #007bff; /* Ubah nilai ini untuk warna utama (misalnya #ff5733 untuk merah) */
+    /* Variabel lainnya dapat diubah di sini */
+}
+    </pre>
+    <p>Setelah mengubah, simpan file dan refresh halaman. Warna ini akan memengaruhi tombol, link, dan elemen lainnya.</p>
+
+    <h2>Cara Mengubah Font dan Ukuran Font</h2>
+    <p>Font default adalah Inter dari Google Fonts. Untuk mengubah:</p>
+    <ul>
+        <li>Buka <code>index.html</code> dan ubah link Google Fonts di bagian <code>&lt;head&gt;</code>.</li>
+        <li>Di <code>style.css</code>, ubah <code>--font-family</code> di <code>:root</code> (misalnya ke 'Poppins' atau font lokal).</li>
+        <li>Untuk ukuran font, ubah <code>--font-size-base</code> (misalnya dari 16px ke 18px).</li>
+    </ul>
+
+    <h2>Cara Mengubah Konten</h2>
+    <p>Buka <code>index.html</code> dan edit teks di setiap section:</p>
+    <ul>
+        <li><strong>Hero Section:</strong> Ubah teks di <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, dan nama di <code>.nav-brand</code>.</li>
+        <li><strong>About Me:</strong> Edit paragraf di <code>.about-text</code>.</li>
+        <li><strong>Skills:</strong> Tambah/hapus <code>.skill-item</code> dan ubah persentase di <code>style="width: 90%;"</code>.</li>
+        <li><strong>Projects:</strong> Ubah gambar src, judul, deskripsi, dan link di <code>.project-card</code>.</li>
+        <li><strong>Experience:</strong> Tambah <code>.timeline-item</code> untuk lebih banyak entri.</li>
+        <li><strong>Contact:</strong> Form sudah siap; tambahkan backend jika diperlukan (misalnya PHP atau Netlify Forms).</li>
+        <li><strong>Footer:</strong> Ubah nama, tahun, dan link sosial.</li>
+    </ul>
+
+    <h2>Cara Mengubah Gambar</h2>
+    <p>Ganti placeholder di folder <code>assets/img/</code> dengan gambar Anda:</p>
+    <ul>
+        <li><code>hero-bg.jpg</code>: Background hero (ukuran rekomendasi: 1200x800px).</li>
+        <li><code>profile.jpg</code>: Foto profil (ukuran: 200x200px, format persegi).</li>
+        <li><code>project1.jpg</code>, dll.: Screenshot project (ukuran: 400x200px).</li>
+        <li><code>favicon.ico</code>: Ikon tab browser (ukuran: 32x32px).</li>
+    </ul>
+    <p>Pastikan gambar dioptimalkan untuk web (gunakan tool seperti TinyPNG) agar loading cepat.</p>
+
+    <h2>Cara Mengubah Spacing dan Layout</h2>
+    <p>Di <code>style.css</code>, ubah <code>--spacing-unit</code> di <code>:root</code> (misalnya dari 1rem ke 1.2rem) untuk menyesuaikan jarak antar elemen. Untuk layout, edit grid di class seperti <code>.skills-grid</code> atau <code>.projects-grid</code>.</p>
+
+    <h2>Cara Deploy di Netlify atau GitHub Pages</h2>
+    <ol>
+        <li><strong>Netlify:</strong> Upload folder ZIP ke Netlify.com, atau hubungkan repository GitHub. Template akan langsung live.</li>
+        <li><strong>GitHub Pages:</strong> Push kode ke repository GitHub, lalu aktifkan Pages di Settings > Pages. Pilih branch utama.</li>
+        <li>Pastikan semua path gambar dan file relatif (tidak menggunakan absolute URL).</li>
+        <li>Untuk form contact, gunakan Netlify Forms dengan menambahkan <code>netlify</code> attribute di form.</li>
+    </ol>
+
+    <h2>Troubleshooting</h2>
+    <ul>
+        <li>Jika dark mode tidak berfungsi, pastikan <code>script.js</code> dimuat di akhir <code>&lt;body&gt;</code>.</li>
+        <li>Untuk responsivitas, test di browser dengan dev tools (mobile view).</li>
+        <li>Jika animasi tidak muncul, pastikan IntersectionObserver didukung (modern browser).</li>
+    </ul>
+
+    <p>Jika Anda memiliki pertanyaan lebih lanjut, hubungi support Envato atau lihat forum komunitas. Template ini modular, jadi jangan ragu untuk menambah section baru!</p>
+</body>
+</html>
